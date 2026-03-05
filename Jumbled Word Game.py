@@ -1,0 +1,20 @@
+from tkinter import*
+screen = Tk()
+screen.geometry("500x500")
+screen.title("sample")
+screen.config(background = 'saddle brown')
+answers=["apple","mango","banana",'achieve','kolkata','evening','servant','receiver','london','ferrari','hollow','horror','master','morning','bottle','pen','router','copy','narrow','wide','dive','love','block','right','simple','deaf','single','knight','hope']
+words=['plpea','gnoma','annaba','hveeica','lkaatko','egvnine','aestnrv','iceever','lndono','rrreifa','wllhoo','oohrrr','rtemsa','nnrgimo','lttobe','enp','ourrte','ypco','rraonw','wdie','ievd','elov','klboc','ightr','plmsie','dfea','glneis','ghtkni','opeh']
+title1 = Label(screen, text = "Jumbled Words Game", bg = "saddle brown", fg = "sandy brown", font = ("times", 37, "bold"))
+title1.place(x = 10, y = 60)
+title2 = Label(screen, text = words[0], bg = "sienna3", fg = "sandybrown", font = ("times", 30, "bold"))
+title2.place(x = 195, y = 160)
+title3 = Entry(screen, bd = 5, bg = "sienna3", fg = "sandy brown", width = 20, font = ("times", 25, "bold"))
+title3.place(x = 65, y = 250)
+check = Button (screen, text = "Check", bg = "DarkOrange4", fg = "sandy brown", font = ("times", 20, "bold"))
+check.place(x = 195, y = 330)
+reset = Button (screen, text = "Reset", bg = "DarkOrange4", fg = "sandy brown", font = ("times", 20, "bold"))
+reset.place(x = 200, y = 400)
+title4 = Label(screen, text = "Score : ", bg = "saddle brown", fg = "sandybrown", font = ("times", 20, "bold"))
+title4.place(x = 200, y = 20)
+screen.mainloop()
